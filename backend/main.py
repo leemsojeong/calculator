@@ -1,7 +1,6 @@
 from fastapi import FastAPI
 
 app = FastAPI()
-
 print("================================")
 print("       사칙연산 계산기")
 print("================================")
